@@ -1,0 +1,7 @@
+{
+  "name": "FoodLens Explorer",
+  "description": "A comprehensive food product discovery tool powered by OpenFoodFacts API, allowing users to search by name or barcode, filter by category, and analyze nutritional data.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
